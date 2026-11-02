@@ -4,6 +4,15 @@ Every Naby build, newest first. Naby updates itself; every update is signed by t
 
 [Русский](Changelog-RU) · [中文](Changelog-ZH)
 
+## Build 51 · 2026.11.01.12 · 2026-11-01
+**Model choice on first run, AI-connect wizard, tools catalog**
+
+- First run: local model first — what fits this computer, no “PC too weak” limits; updated model catalog (Qwen3.5/3.6, Gemma 4, LFM3, GigaChat 3.1).
+- “How to connect AI”: a wizard with service cards and an instant key check; a guide with screenshots on the site.
+- AI tools catalog from GitHub: “tools”, “tools for <profession>”, install after your yes.
+- “What Naby can do” — a feature map by blocks and professions; a clear answer when no AI is connected yet.
+- “Top skills” — the agent skills ranking; “what needs me”; tasks from GitHub on “@naby” from allowed people.
+
 ## Build 50 · 2026.10.31.11 · 2026-10-31
 **Community professions: install and share your own**
 
