@@ -3,7 +3,7 @@
 - [Home](Home) · [RU](Home-RU) · [中文](Home-ZH)
 - [Installation](Installation)
 - [First steps](First-Steps)
-- [Features](Features)
+- [Features](Features) · [Feature map](Feature-Map)
 - [Commands](Commands)
 - [Professions](Professions)
 - [Privacy and security](Privacy-and-Security)
