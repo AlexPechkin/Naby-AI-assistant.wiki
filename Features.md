@@ -155,3 +155,11 @@ A2A is an open agent-to-agent protocol (Linux Foundation). Naby speaks it in bot
 ## Privacy
 
 See [Privacy and security](Privacy-and-Security).
+## New in build 51
+
+- **Model choice on first run**: Naby checks memory, GPU and disk and marks which local models fit this computer; no “PC too weak” limits — a warning, and the decision is yours. Updated catalog (Qwen3.5/3.6, Gemma 4, LFM3, GigaChat 3.1) in Settings → Local model catalog and by saying “models”.
+- **“How to connect AI” wizard**: service card → where to get the key → paste → instant check. Step-by-step guide with screenshots: https://neuralaibaby.tech/guide-ai.html
+- **AI tools catalog from GitHub**: 172 open projects and agent skills by profession, described in EN/RU/ZH; “tools”, “tools for <profession>”, “find tool …”, “install tool N” — installed only after your yes. After you pick a profession Naby suggests matching tools itself. “Top skills” shows the daily Best Agent Skills ranking.
+- **Feature map**: “what can you do” in Naby, ❓ Help, [Feature map](Feature-Map) and https://neuralaibaby.tech/features.html
+- **“What needs me”**: only what cannot move without you — skills awaiting approval, dropped tasks, board errors, broken watchers, unverified answers. Nothing when all is well.
+- **Tasks from GitHub**: “watch github owner/repo for login1, login2” — Naby takes a task when an allowed person writes “@naby …” in an issue or comment; who wrote it comes from GitHub, not from the text; writes to GitHub only after your yes.
