@@ -4,6 +4,14 @@ Every Naby build, newest first. Naby updates itself; every update is signed by t
 
 [Русский](Changelog-RU) · [中文](Changelog-ZH)
 
+## Build 55 · 2026.11.03.1 · 2026-11-03
+**Profession constructor: first 8 blocks work**
+
+- New “constructor blocks” tool (Russian only): PDF notes and form fields, a PDF copy with annotations and page rotation, a selected PDF table; statistics on your data; linear optimization; job-shop scheduling; checks of 1C OData and Odoo answers.
+- Libraries install into separate exact-version environments with your permission; results go to new files, never over yours.
+- Closing Naby during an update download no longer hangs; “Close anyway” saves memory and closes.
+- Files that merely contain “key” inside another word open normally; real key files stay closed. XML and JSON can be saved and quoted as sources.
+
 ## Build 53 · 2026.11.02.14 · 2026-11-02
 **Tester fixes, verified on Astra and ALT Linux**
 
