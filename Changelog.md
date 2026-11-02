@@ -4,6 +4,20 @@ Every Naby build, newest first. Naby updates itself; every update is signed by t
 
 [Русский](Changelog-RU) · [中文](Changelog-ZH)
 
+## Build 53 · 2026.11.02.14 · 2026-11-02
+**Tester fixes, verified on Astra and ALT Linux**
+
+- The welcome screen scrolls when taller than the window; the model list scrolls on its own, “Done” stays reachable.
+- Linux without a system tray: the window is shown, no traceback in the log.
+- Verified on Astra Linux 1.8 and ALT Linux p11: install, Python, modules, Tk, profession packages, start.
+
+## Build 52 · 2026.11.02.13 · 2026-11-02
+**Four new professions with verifiable calculations**
+
+- Business analyst, finance (RU), office manager, personal assistant — calculation packages with quotes from your files; 14 in total.
+- Assistant's calendar as an .ics file; finance rules checked against the tax service weekly (“update rules”).
+- Shared package base: Excel formula-injection guard, tidy Word tables, one authority check.
+
 ## Build 51 · 2026.11.01.12 · 2026-11-01
 **Model choice on first run, AI-connect wizard, tools catalog**
 
