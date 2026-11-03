@@ -4,6 +4,22 @@ Naby 的所有版本，最新在前。Naby 会自动更新，每次更新均由�
 
 [English](Changelog) · [Русский](Changelog-RU)
 
+## 版本 59 · 2026.11.03.5 · 2026-11-03
+**营销人员、再增 14 个构建模块，以及无现成工具时在程序窗口中工作**
+
+- 后备层 agent-desktop：当程序没有现成工具或工具失败时，Naby 读取程序的界面树并从内部点按控件。此前 Linux 上只能发送按键。
+- 已内置于 Naby：无需下载或安装，校验和已固定。按程序授权、“停止”、发送与删除前的询问，以及对密码、终端和密码管理器的拒绝均保持不变。
+- 尚未在真实桌面上验证：已列入测试清单。
+- 营销人员：配置中不再凭记忆写入固定期限与罚款；九种场景的技能与“俄罗斯营销”模块（指标、分群、UTM、文案与广告审核、内容计划、Telegram Desktop、通过 Yandex MCP 的 Metrica 与 Direct）。Naby 不会自行发布。
+- 新增构建模块：Chronos、Aider、Bitrix24、FFmpeg（响度、字幕、剪辑）、QGIS 处理、Blender 几何、Minstroy、EIS、Arshin、GOST R 50779、Unity LOD——标注“未实机验证”。
+
+## 版本 58 · 2026.11.03.4 · 2026-11-03
+**227 个新构建器文件与更多模块，部分待测试**
+
+- 227 个构建器文件（PostgreSQL、NIST AI RMF、Gramota.ru、VetIS、SHRM、GRLS、Minstroy、EIS、Arshin、GOST R 50779、Unity LOD 等）已按校验和核对。
+- 模块：语音转文字、基于所选论文的问答、基于文档的报告、QGIS、Blender、KOMPAS——已接入并标注“未实机验证”；FFmpeg 音频已验证。
+- Aider 与 Bitrix24 暂未接入。
+
 ## 版本 55 · 2026.11.03.1 · 2026-11-03
 **职业构建器：首批 8 个模块可用**
 
