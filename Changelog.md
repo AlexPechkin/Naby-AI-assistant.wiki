@@ -4,6 +4,22 @@ Every Naby build, newest first. Naby updates itself; every update is signed by t
 
 [Русский](Changelog-RU) · [中文](Changelog-ZH)
 
+## Build 59 · 2026.11.03.5 · 2026-11-03
+**Marketer, 14 more constructor blocks and working in program windows without a ready tool**
+
+- Fallback layer agent-desktop: Naby reads a program’s interface tree and presses controls from the inside when the program has no ready tool or the tool failed. On Linux only keys worked before.
+- Built into Naby: nothing to download or install, checksums pinned. Per-program permission, “Stop”, questions before sending and deleting, and refusal for passwords, terminals and password managers are unchanged.
+- Not yet verified on a real desktop: on the testers’ list.
+- Marketer: profile without fixed deadlines and fines from memory, a nine-scenario skill and a “Marketing RF” block (metrics, segments, UTM, copy and ad review, content plan, Telegram Desktop, Metrica and Direct via Yandex MCP). Naby does not publish by itself.
+- New constructor blocks: Chronos, Aider, Bitrix24, FFmpeg (loudness, subtitles, clips), QGIS processing, Blender geometry, Minstroy, EIS, Arshin, GOST R 50779, Unity LOD — marked “not verified live”.
+
+## Build 58 · 2026.11.03.4 · 2026-11-03
+**227 new constructor files and more blocks, some under testing**
+
+- A set of 227 constructor files (PostgreSQL, NIST AI RMF, Gramota.ru, VetIS, SHRM, GRLS, Minstroy, EIS, Arshin, GOST R 50779, Unity LOD and more) checked against checksums.
+- Blocks: speech to text, questions over selected papers, reports over documents, QGIS, Blender, KOMPAS — connected and marked “not verified live”; FFmpeg audio verified.
+- Aider and Bitrix24 are not connected yet.
+
 ## Build 55 · 2026.11.03.1 · 2026-11-03
 **Profession constructor: first 8 blocks work**
 
